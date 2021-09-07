@@ -25,7 +25,7 @@ Grundgebühr 1€ + 0.15€ per minute
 
 # Autofahrt
 
-* Benzin: 0,15€ pro km (Benzinpreis am 07.09.21, Verbrauch im Durchschnitt: 7l/100km)
+* Benzin: 0,15€ pro km (Benzinpreis am 07.09.21 in 48161: 1,35€/l, Verbrauch im Durchschnitt: 7l/100km)
 
 # Router
 
