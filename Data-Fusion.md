@@ -23,6 +23,9 @@ Grundgebühr 1€ + 0.15€ per minute
 
 (Source: https://de.statista.com/statistik/daten/studie/1037358/umfrage/co2-emissionen-von-e-scootern-im-vergleich-mit-anderen-verkehrsmitteln-in-den-usa/)
 
+# Autofahrt
+
+* Benzin: 0,15€ pro km (Benzinpreis am 07.09.21, Verbrauch im Durchschnitt: 7l/100km)
 
 # Router
 
