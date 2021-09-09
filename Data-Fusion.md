@@ -17,7 +17,7 @@ Grundgebühr 1€ + 0.15€ per minute
 
 # CO2 emissions per km
 
-* Car: 126 g
+* Car: 257 g
 * E-Scooter: 126 g
 * Bicycle: 5 g
 
